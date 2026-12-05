@@ -1,0 +1,12 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": ":dog: RescueGroups MCP Server :robot:",
+  "excludeFolders": [
+    "conductor",
+    "dist",
+    "node_modules",
+    "target",
+    "test",
+    "tests"
+  ]
+}
